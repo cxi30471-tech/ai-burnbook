@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "subscriptions": [
+    {
+      "name": "ChatGPT",
+      "plan": "Plus",
+      "price": 20,
+      "cycle": "monthly",
+      "renew_date": "2026-12-22",
+      "card_label": "Infini",
+      "card_last4": "1234",
+      "category": "Chat",
+      "id": "sub_f6d6a168",
+      "currency": "USD",
+      "status": "active",
+      "auto_renew": true
+    },
+    {
+      "name": "Claude",
+      "plan": "Pro",
+      "price": 20,
+      "cycle": "monthly",
+      "renew_date": "2026-12-29",
+      "card_label": "Gate",
+      "card_last4": "5678",
+      "category": "Chat",
+      "id": "sub_776777f0",
+      "currency": "USD",
+      "status": "active",
+      "auto_renew": true
+    },
+    {
+      "name": "Gemini",
+      "plan": "Advanced (trial)",
+      "price": 19.99,
+      "cycle": "monthly",
+      "trial_end": "2026-12-19",
+      "renew_date": "2026-12-19",
+      "card_label": "Infini",
+      "card_last4": "1234",
+      "category": "Chat",
+      "id": "sub_778e0bfe",
+      "currency": "USD",
+      "status": "active",
+      "auto_renew": true
+    },
+    {
+      "name": "Cursor",
+      "plan": "Pro yearly",
+      "price": 192,
+      "cycle": "yearly",
+      "renew_date": "2027-05-06",
+      "card_label": "Gate",
+      "card_last4": "5678",
+      "category": "Coding",
+      "id": "sub_3cb91c71",
+      "currency": "USD",
+      "status": "active",
+      "auto_renew": true
+    },
+    {
+      "name": "Midjourney",
+      "plan": "Basic",
+      "price": 10,
+      "cycle": "monthly",
+      "renew_date": "2027-01-07",
+      "auto_renew": false,
+      "category": "Image",
+      "id": "sub_b0224cc8",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "name": "1Password",
+      "plan": "Individual (trial)",
+      "price": 35.88,
+      "cycle": "yearly",
+      "trial_end": "2026-12-20",
+      "renew_date": "2026-12-20",
+      "category": "Tools",
+      "id": "sub_64a413e8",
+      "currency": "USD",
+      "status": "active",
+      "auto_renew": true
+    }
+  ],
+  "balances": [
+    {
+      "name": "Relay A (Claude/GPT)",
+      "kind": "relay",
+      "balance": 3.2,
+      "low_threshold": 5,
+      "base_url": "https://relay.example.com",
+      "key_env": "RELAY_A_KEY",
+      "id": "bal_68c5299a",
+      "currency": "USD"
+    },
+    {
+      "name": "DeepSeek API",
+      "kind": "api",
+      "balance": 42.5,
+      "currency": "CNY",
+      "low_threshold": 10,
+      "id": "bal_67aa6ff6"
+    },
+    {
+      "name": "OpenRouter",
+      "kind": "api",
+      "balance": 18.75,
+      "low_threshold": 5,
+      "id": "bal_36b0aa37",
+      "currency": "USD"
+    }
+  ],
+  "payments": [
+    {
+      "date": "2026-11-22",
+      "name": "ChatGPT Plus",
+      "amount": 20,
+      "currency": "USD",
+      "card_last4": "1234"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "Claude Pro",
+      "amount": 20,
+      "currency": "USD",
+      "card_last4": "5678"
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Midjourney Basic",
+      "amount": 10,
+      "currency": "USD",
+      "card_last4": ""
+    }
+  ]
+}
