@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run tests
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Smoke test demo
+        run: |
+          PYTHONPATH=src python -m ai_burnbook --file /tmp/demo-ledger.json demo
+          PYTHONPATH=src python -m ai_burnbook --file /tmp/demo-ledger.json report -o /tmp/report.html
+          PYTHONPATH=src python -m ai_burnbook --file /tmp/demo-ledger.json ics -o /tmp/burnbook.ics
