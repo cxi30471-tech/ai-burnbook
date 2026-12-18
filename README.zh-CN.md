@@ -103,3 +103,7 @@ burnbook fetch-balance "中转A"
 ## 许可证
 
 MIT
+
+## 社区
+
+- [LINUX DO](https://linux.do) —— 感谢 LINUX DO 社区的反馈与支持。

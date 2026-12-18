@@ -116,3 +116,7 @@ use, and presets for services in your country.
 ## License
 
 MIT
+
+## Community
+
+- [LINUX DO](https://linux.do) — thanks to the LINUX DO community for feedback and support.
